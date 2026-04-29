@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lujain Portfolio</title>
+  <link rel="stylesheet" href="CV.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+  <div id="particles-js"></div>
+  <div class="container">
+    <header>
+      <div class="header-flex">
+        <img src="profile.jpg" alt="Lujain" class="profile-img">
+        <div>
+          <h1>Lujain Mohammed Al-Nahedh</h1>
+          <p>Computer Information Systems Student | Shaqra University</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-user"></i>
+        <span>About Me</span>
+      </div>
+      <p class="about-text">
+        I am Lujain, a Computer Information Systems student with a strong focus on Cyber Security and Data Analysis. I combine my academic studies with professional certifications to build secure and smart digital solutions. I am dedicated to developing my technical expertise through practical projects.
+      </p>
+    </section>
+
+    <section class="projects-section">
+      <h2 class="section-title">Academic Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <i class="fas fa-seedling project-icon"></i>
+          <h3>Sharek Project</h3>
+          <p>Resource sharing platform for students.</p>
+          <button class="view-btn" onclick="window.open('sharek.pdf', '_blank')">click to view project</button>
+        </div>
+        <div class="project-card">
+          <i class="fas fa-spa project-icon"></i>
+          <h3>Glowly Spas</h3>
+          <p>A comprehensive management system for beauty and spa centers.</p>
+          <button class="view-btn" onclick="window.open('Glowly_Spas.pdf', '_blank')">click to view project</button>
+        </div>
+        <div class="project-card">
+          <i class="fas fa-database project-icon"></i>
+          <h3>Database Project</h3>
+          <p>Detailed design and implementation of a robust database system.</p>
+          <button class="view-btn" onclick="window.open('Database_project.pdf', '_blank')">click to view project</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-award"></i>
+        <span>Certifications</span>
+      </div>
+      <ul class="list-items">
+        <li><i class="fas fa-certificate"></i> IBM Cybersecurity Certificate</li>
+        <li class="cert-img"><img src="IBM_Cyber.png" alt="IBM Cybersecurity"></li>
+        <li><i class="fas fa-certificate"></i> AI Fundamentals - SDAIA</li>
+        <li class="cert-img"><img src="SDAIA_AI.png" alt="SDAIA"></li>
+        <li><i class="fas fa-certificate"></i> Database Design - Oracle</li>
+        <li class="cert-img"><img src="Database_Design.png" alt="Oracle"></li>
+        <li><i class="fas fa-certificate"></i> HTML5 Essentials - Cisco</li>
+        <li class="cert-img"><img src="HTML_Essentials.png" alt="Cisco"></li>
+        <li><i class="fas fa-certificate"></i> Data Analysis Fundamentals</li>
+        <li class="cert-img"><img src="Data_Analysis.png" alt="Data Analysis"></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-link"></i>
+        <span>Connect with Me</span>
+      </div>
+      <ul class="list-items">
+        <li><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/lujain-mohammed-8571a4336" target="_blank">LinkedIn Profile</a></li>
+        <li><i class="fas fa-envelope"></i> <a href="mailto:Alnahdljyn@gmail.com">Alnahdljyn@gmail.com</a></li>
+        <li><i class="fas fa-phone-alt"></i> <a href="tel:+966545570797">0545570797</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <script>
+    particlesJS("particles-js", {
+      "particles": {
+      "number": { "value": 50, "density": { "enable": true, "value_area": 800 } },
+        "color": { "value": "#ffffff" },
+        "shape": { "type": "circle" },
+        "opacity": { "value": 0.2 },
+        "size": { "value": 2 },
+        "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.1, "width": 1 },
+        "move": { "enable": true, "speed": 1 }
+      }
+    });
+  </script>
+</body>
+</html>
